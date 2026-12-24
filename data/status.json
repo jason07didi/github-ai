@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-24T16:25:34Z",
+  "last_updated": "2026-12-24T21:30:17Z",
   "project_count": 160,
   "translated_this_run": 179,
-  "cover_fetches_this_run": 1,
+  "cover_fetches_this_run": 2,
   "query_count": 25,
   "translation_engine": "Helsinki-NLP/opus-mt-en-zh"
 }
